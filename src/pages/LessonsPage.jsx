@@ -204,6 +204,7 @@ export function LessonsPage({
         <div className="visual-lesson-box" style={{ padding: compact ? 14 : 18, marginBottom: 12 }}>
           <SubtopicVisual id={sec.visualId} />
         </div>
+        <div className="mobile-swipe-hint" aria-hidden="true">← Swipe diagram to view all →</div>
         <div className="subtopics-stack" style={{ marginBottom: 12 }}>
           {sec.points.map((pt) => (
             <div key={pt.name} className="subtopic-card" style={{ padding: compact ? '10px 12px' : '12px 14px' }}>

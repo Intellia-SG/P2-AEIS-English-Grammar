@@ -708,3 +708,127 @@
   padding-top: 16px;
   border-top: 1.5px solid #eceaf5;
 }
+
+.exam-start-body {
+  padding: 32px 24px 36px;
+  text-align: center;
+}
+
+/* Mobile Polish for Practice & Exam (Laptop/Desktop Unchanged) */
+@media (max-width: 919px) {
+  .kbd-hint {
+    display: none;
+  }
+}
+
+@media (max-width: 639px) {
+  .exam-start-body {
+    padding: 20px 14px 24px;
+  }
+
+  .exam-sheet {
+    border-radius: 16px;
+  }
+
+  .exam-sheet-head {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+
+  .exam-sheet-body {
+    padding: 14px 12px;
+  }
+
+  .exam-stem {
+    padding: 13px 14px;
+    font-size: 17px;
+    line-height: 1.45;
+    margin-bottom: 14px;
+  }
+
+  .exam-blank {
+    min-width: 56px;
+    padding: 0 5px;
+  }
+
+  .choice-row {
+    min-height: 50px;
+    padding: 10px 12px;
+    gap: 10px;
+    font-size: 15px;
+    border-radius: 12px;
+  }
+
+  .choice-key {
+    width: 30px;
+    height: 30px;
+    font-size: 13px;
+    border-radius: 8px;
+  }
+
+  .choice-status {
+    font-size: 11.5px;
+  }
+
+  .exam-sheet-foot {
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .exam-sheet-foot .btn {
+    flex: 1 1 auto;
+    min-height: 40px;
+    padding: 0 12px;
+    font-size: 13.5px;
+  }
+
+  .exam-sidebar {
+    padding: 14px 12px;
+    border-radius: 16px;
+  }
+
+  .palette-btn {
+    height: 38px;
+    font-size: 13px;
+  }
+
+  .summary-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .summary-metric {
+    padding: 10px 12px;
+  }
+
+  .summary-metric-val {
+    font-size: 20px;
+  }
+
+  .practice-set-rail {
+    width: 58px;
+    padding: 10px 4px;
+  }
+
+  .practice-set-num {
+    font-size: 21px;
+  }
+
+  .practice-set-content {
+    padding: 12px;
+  }
+
+  .practice-set-head {
+    flex-wrap: wrap;
+    gap: 4px 8px;
+  }
+
+  .practice-set-title {
+    font-size: 15.5px;
+  }
+
+  .practice-set-desc {
+    font-size: 12.5px;
+  }
+}

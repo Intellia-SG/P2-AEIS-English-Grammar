@@ -1588,3 +1588,297 @@ svg {
     margin: 24px auto 8px;
   }
 }
+
+/* ===== Mobile & Small Tablet Polish (Laptop/Desktop Unchanged) ===== */
+@media (max-width: 768px) {
+  html,
+  body {
+    background-attachment: scroll;
+  }
+}
+
+.mobile-swipe-hint {
+  display: none;
+}
+
+@media (max-width: 639px) {
+  .mobile-swipe-hint {
+    display: block;
+    text-align: center;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--text-muted);
+    margin: -6px 0 10px;
+  }
+
+  .header-inner {
+    padding: 8px 12px 10px;
+    gap: 8px;
+  }
+
+  .brand-mark img {
+    height: 30px !important;
+    width: auto !important;
+  }
+
+  .brand-title {
+    font-size: 15px;
+  }
+
+  .brand-sub {
+    font-size: 9.5px;
+  }
+
+  .header-nav {
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 6px;
+    padding-bottom: 2px;
+  }
+
+  .header-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-pill {
+    flex: 0 0 auto;
+    min-height: 34px;
+    padding: 5px 10px;
+    font-size: 12.5px;
+    border-radius: 10px;
+    white-space: nowrap;
+    gap: 5px;
+  }
+
+  .header-nav .hide-xs {
+    display: inline;
+  }
+
+  .stage-main {
+    padding: 14px 12px 28px;
+  }
+
+  .welcome-shell {
+    border-radius: 20px;
+  }
+
+  .welcome-banner {
+    padding: 18px 14px 20px;
+  }
+
+  .banner-eyebrow {
+    font-size: 10.5px;
+    padding: 4px 10px;
+  }
+
+  .welcome-body {
+    padding: 16px 12px 18px;
+    gap: 14px;
+  }
+
+  .cta-purple {
+    width: 100%;
+    max-width: 340px;
+    min-height: 48px;
+    padding: 0 20px;
+    font-size: 16px;
+  }
+
+  .pip-banner {
+    padding: 14px;
+    gap: 12px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .pip-left {
+    min-width: 0;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .pip-quote {
+    font-size: 14px;
+  }
+
+  .pip-banner > .btn {
+    width: 100%;
+  }
+
+  .page-toolbar {
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .page-title-row {
+    gap: 8px;
+  }
+
+  .page-title-row h1 {
+    font-size: 22px;
+  }
+
+  .count-pill {
+    font-size: 12px;
+    padding: 3px 10px;
+  }
+
+  .lessons-grid {
+    gap: 14px;
+  }
+
+  .explorer-body {
+    padding: 13px 14px 10px;
+  }
+
+  .explorer-title {
+    font-size: 16.5px;
+  }
+
+  .panel-card {
+    padding: 14px 12px;
+    border-radius: 18px;
+  }
+
+  .screen-title {
+    font-size: 22px;
+  }
+
+  .loop-step {
+    padding: 13px 12px;
+    border-radius: 14px;
+    margin-bottom: 12px;
+  }
+
+  .lesson-hero-row {
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .lesson-goals-card {
+    padding: 10px 12px;
+  }
+
+  .lesson-goals-list {
+    font-size: 13.5px;
+    gap: 3px;
+  }
+
+  /* Keep SVG rule diagrams readable via smooth horizontal swipe on narrow phones */
+  .visual-lesson-box {
+    padding: 12px 10px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    justify-content: flex-start;
+  }
+
+  .visual-lesson-box > svg {
+    min-width: 500px;
+    max-width: none !important;
+    height: auto;
+    flex-shrink: 0;
+  }
+
+  .subtopic-card {
+    padding: 10px 11px;
+    gap: 10px;
+  }
+
+  .subtopic-code {
+    min-width: 30px;
+    padding: 2px 6px;
+    font-size: 12px;
+  }
+
+  .subtopic-title {
+    font-size: 15px;
+  }
+
+  .subtopic-rule {
+    font-size: 13.5px;
+  }
+
+  .wr-card {
+    padding: 10px 11px;
+  }
+
+  .wr-text {
+    font-size: 15px;
+  }
+
+  .lab-sentence {
+    font-size: 16px;
+    padding: 11px 12px;
+    line-height: 1.55;
+  }
+
+  .lab-chip {
+    min-height: 36px;
+    padding: 5px 11px;
+    font-size: 13px;
+  }
+
+  .prep-marker {
+    width: 30px;
+    height: 30px;
+    margin-left: -15px;
+    margin-top: -15px;
+    font-size: 13px;
+    border-width: 2.5px;
+  }
+
+  .option-btn {
+    min-height: 48px;
+    padding: 10px 12px;
+    font-size: 15px;
+  }
+
+  .lesson-pager {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding-top: 14px;
+  }
+
+  .lesson-pager > .small-label {
+    order: -1;
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 13px;
+  }
+
+  .lesson-pager > .btn {
+    width: 100%;
+    padding: 0 12px;
+    font-size: 14px;
+    min-height: 42px;
+  }
+
+  .score-hero {
+    padding: 16px;
+    gap: 14px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .score-ring {
+    width: 88px;
+    height: 88px;
+  }
+
+  .score-ring span:first-child {
+    font-size: 28px !important;
+  }
+
+  .completion-wrap {
+    padding: 20px 14px;
+  }
+
+  .modal-card {
+    padding: 18px 16px;
+    border-radius: 18px;
+  }
+}

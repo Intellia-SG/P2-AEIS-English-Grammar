@@ -89,7 +89,7 @@ export function QuizPage({ soundEnabled, quizIndex, onIndexChange, answers, onSe
           </span>
         </div>
 
-        <div className="exam-sheet" style={{ padding: '32px 24px 36px', textAlign: 'center' }}>
+        <div className="exam-sheet exam-start-body">
           <div className="rainbow-frame" style={{ maxWidth: 460, margin: '0 auto 22px' }}>
             <SceneImage
               src="./assets/hero-grammar.jpg"
